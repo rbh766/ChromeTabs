@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Tabs Organizer</title>
+  <link rel="stylesheet" href="popup-enhanced.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Tabs</h2>
+    </div>
+    
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search tabs..." class="search-input">
+    </div>
+    
+    <div class="tabs-content" id="tabsContent">
+      <div class="tabs-columns" id="tabsColumns">
+        <!-- Tabs will be populated here -->
+      </div>
+    </div>
+    
+    <div class="footer">
+      <div class="tab-count" id="tabCount">0 tabs</div>
+      <div class="duplicate-count" id="duplicateCount"></div>
+    </div>
+  </div>
+  
+  <script src="popup-enhanced.js"></script>
+</body>
+</html>
